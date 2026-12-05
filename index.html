@@ -142,17 +142,17 @@
       --sand: #E8C99B;
       --sun: #E9A45B;
       --coast: #A9C6B0;
-      
+
       --bg: #FBF4E6;
       --bg2: #F1E2C6;
       --text: #17243A;
       --muted: #4A586D;
       --line: rgba(23, 36, 58, 0.16);
       --link: #A84A2A;
-      
+
       --h: "Bricolage Grotesque", Georgia, "Times New Roman", serif;
       --b: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      
+
       box-sizing: border-box;
       padding-top: env(safe-area-inset-top, 0px);
       padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -520,55 +520,24 @@
     }
 
     /* =========================================
-       7. TRABALHO RECENTE (CASE)
+       7. DÚVIDAS FREQUENTES (FAQ)
        ========================================= */
-    .case {
+    .faq-list {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: center;
+      gap: 1.75rem 2.5rem;
+      border-top: 1px solid var(--line);
+      padding-top: 1.75rem;
     }
 
-    .case h2 {
-      font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+    .faq-item h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.45rem;
     }
 
-    .case p {
+    .faq-item p {
+      margin: 0;
       color: var(--muted);
-    }
-
-    .case-box {
-      background: var(--deep);
-      color: var(--sand);
-      border-radius: 20px;
-      padding: 2rem;
-      border: 1px solid var(--line);
-    }
-
-    .case-box h3 {
-      color: #FBF1DC;
-      font-size: 1.6rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .case-box a {
-      color: var(--sun);
-      font-weight: 600;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-top: 1rem;
-    }
-
-    .tags span {
-      background: rgba(169, 198, 176, 0.18);
-      color: var(--coast);
-      padding: 0.3rem 0.8rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
     }
 
     /* =========================================
@@ -646,7 +615,7 @@
       }
 
       .pack,
-      .case {
+      .faq-list {
         grid-template-columns: 1fr;
       }
 
@@ -706,7 +675,7 @@
         <ul>
           <li><a href="#servicos">Serviços</a></li>
           <li><a href="#processo">Como funciona</a></li>
-          <li><a href="#case">Trabalho recente</a></li>
+          <li><a href="#faq">Dúvidas frequentes</a></li>
         </ul>
 
         <a class="btn btn-clay" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
@@ -718,7 +687,8 @@
         <div>
           <h1>Seu negócio visível onde o cliente procura.</h1>
           <p class="lead">
-          A WaveCE cria sites, cardápios digitais e perfis no Google para negócios. Preço fechado, entrega rápida e atendimento direto pelo WhatsApp.          </p>
+            A WaveCE cria sites, cardápios digitais e perfis no Google para negócios. Preço fechado, entrega rápida e atendimento direto pelo WhatsApp.
+          </p>
           <div class="cta-row">
             <a class="btn btn-clay" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
               Pedir orçamento
@@ -775,7 +745,7 @@
               <li>Perfil no Google Meu Negócio criado ou otimizado</li>
               <li>QR Code para balcão, cartão e redes sociais</li>
             </ul>
-            <a class="btn" href="https://wa.me/558894428983?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Landing%20page%20completa." target="_blank" rel="noopener noreferrer">
+            <a class="btn" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Landing%20page%20completa." target="_blank" rel="noopener noreferrer">
               Quero minha landing page
             </a>
           </div>
@@ -852,27 +822,42 @@
       </div>
     </section>
 
-    <!-- Seção: Trabalho Recente -->
-    <section id="case">
-      <div class="wrap case">
-        <div>
-          <h2>Trabalho recente na região</h2>
-          <p>
-            Cada site é pensado para o cliente que vai usá-lo. Na Refrimar, empresa de ar-condicionado sediada em Aracati que atende toda a região, o visitante calcula sozinho a potência ideal em BTUs e já pede o orçamento pelo WhatsApp.
-          </p>
+    <!-- Seção: Dúvidas Frequentes -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Dúvidas frequentes</h2>
+          <p>Respostas diretas antes de você pedir seu orçamento no WhatsApp.</p>
         </div>
 
-        <div class="case-box">
-          <h3>Refrimar Refrigeração</h3>
-          <p>Site com serviços, galeria de obras, simulador de BTUs e pedido de orçamento direto no WhatsApp.</p>
-          <div class="tags">
-            <span>Site institucional</span>
-            <span>Simulador</span>
-            <span>WhatsApp</span>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Preciso pagar domínio e hospedagem?</h3>
+            <p>
+              Você paga apenas o registro anual do seu domínio próprio (como <em>seunegocio.com.br</em>, feito direto no Registro.br no seu nome). Para sites institucionais, landing pages e cardápios digitais, configuramos uma hospedagem rápida, segura com HTTPS e sem mensalidade de servidor.
+            </p>
           </div>
-          <p style="margin: 1.25rem 0 0">
-            <a href="https://refrimarce.com.br" target="_blank" rel="noopener noreferrer">Ver o site da Refrimar</a>
-          </p>
+
+          <div class="faq-item">
+            <h3>Como funciona a manutenção mensal?</h3>
+            <p>
+              É um plano opcional (a partir de R$ 50/mês) para quem não quer se preocupar com alterações técnicas. Sempre que precisar mudar valores, trocar fotos, atualizar horários ou incluir novos itens, basta mandar mensagem no WhatsApp que a Wavece atualiza o site para você.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Vocês atendem fora da sede?</h3>
+            <p>
+              Sim. Atendemos online e com visitas presenciais agendadas nos municípios de <strong>Aracati</strong>, <strong>Fortim</strong> e <strong>Icapuí</strong> — incluindo distritos e praias como Canoa Quebrada, Majorlândia, Pontal de Maceió, Redonda e cidades vizinhas.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Qual o prazo de entrega e como é o pagamento?</h3>
+            <p>
+              Perfis no Google Meu Negócio e cardápios digitais costumam ficar prontos em poucos dias; landing pages e sites institucionais têm prazo definido na proposta conforme o envio das fotos e informações. O pagamento é dividido em 50% no início e 50% na entrega no ar.
+            </p>
+          </div>
         </div>
       </div>
     </section>
