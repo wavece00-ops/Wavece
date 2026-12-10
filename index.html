@@ -43,7 +43,6 @@
     "description": "Agência digital especializada na criação de sites, landing pages, cardápios digitais, otimização de Google Meu Negócio e automações para negócios em todo o Litoral Leste do Ceará.",
     "url": "https://wavece.com.br/",
     "telephone": "+55-88-99442-8983",
-    "priceRange": "R$ 50 - R$ 900+",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Aracati",
@@ -78,11 +77,6 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Landing page completa com Google Meu Negócio"
-          },
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "price": "290.00",
-            "priceCurrency": "BRL"
           }
         },
         {
@@ -90,11 +84,6 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Site institucional"
-          },
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "price": "900.00",
-            "priceCurrency": "BRL"
           }
         },
         {
@@ -102,11 +91,6 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Cardápio digital com QR Code e WhatsApp"
-          },
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "price": "250.00",
-            "priceCurrency": "BRL"
           }
         },
         {
@@ -114,11 +98,6 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Criação e otimização de Google Meu Negócio"
-          },
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "price": "150.00",
-            "priceCurrency": "BRL"
           }
         }
       ]
@@ -387,22 +366,8 @@
     .hero p.lead {
       font-size: 1.2rem;
       max-width: 34rem;
-      margin: 1.5rem 0 1.25rem;
+      margin: 1.5rem 0 2rem;
       color: var(--sand);
-    }
-
-    .hero p.promo {
-      display: inline-block;
-      margin: 0 0 2rem;
-      padding: 0.55rem 1.1rem;
-      border-radius: 999px;
-      background: var(--sun);
-      color: var(--deep);
-      font-weight: 500;
-    }
-
-    .hero p.promo strong {
-      font-weight: 700;
     }
 
     .cta-row {
@@ -468,7 +433,7 @@
     }
 
     .pack .price {
-      font: 700 2.6rem var(--h);
+      font: 700 1.7rem var(--h);
       line-height: 1;
       justify-self: end;
       align-self: end;
@@ -523,6 +488,10 @@
       text-align: right;
     }
 
+    .row .pr a {
+      color: var(--link);
+    }
+
     .row .pr small {
       display: block;
       font-weight: 400;
@@ -540,6 +509,67 @@
 
     .areas strong {
       color: var(--text);
+    }
+
+    /* =========================================
+       5b. GUIA LOCAL (QUIXABA)
+       ========================================= */
+    .guide {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .guide h2 {
+      font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+    }
+
+    .guide p {
+      color: var(--muted);
+      margin: 0.9rem 0 0;
+      max-width: 36rem;
+    }
+
+    .guide .cta-row {
+      margin-top: 1.5rem;
+    }
+
+    .btn-ghost {
+      border-color: var(--line);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: var(--bg2);
+    }
+
+    .guide-list {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 1.25rem;
+      border-left: 4px solid var(--coast);
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .guide-list li {
+      color: var(--muted);
+    }
+
+    .guide-list strong {
+      display: block;
+      color: var(--text);
+      font-family: var(--h);
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+
+    @media (max-width: 860px) {
+      .guide {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
     }
 
     /* =========================================
@@ -788,6 +818,7 @@
           <li><a href="#servicos">Serviços</a></li>
           <li><a href="#processo">Como funciona</a></li>
           <li><a href="#faq">Dúvidas frequentes</a></li>
+          <li><a href="quixaba/">Guia Wav</a></li>
         </ul>
 
         <a class="btn btn-clay" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
@@ -810,8 +841,7 @@
         <div>
           <h1>Seu negócio visível onde o cliente procura.</h1>
           <p class="lead">
-Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios digitais, Google Meu Negócio e muito mais, com preço fechado, entrega rápida e atendimento direto pelo WhatsApp.</p>
-          <p class="promo">Promoção: landing page completa de <s>R$ 400</s> por <strong>R$ 290</strong></p>
+Criamos soluções tecnológicas para o seu empreendimento: sites, sistemas, cardápios digitais, Google Meu Negócio e muito mais, com preço fechado, entrega rápida e atendimento direto pelo WhatsApp.</p>
           <div class="cta-row">
             <a class="btn btn-clay" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
               Pedir orçamento
@@ -861,7 +891,7 @@ Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios di
             </a>
           </div>
           <div class="price">
-            <small>promoção: de <s>R$ 400</s> por</small>R$ 290
+            <small>valor sob consulta</small>Consultar orçamento
           </div>
         </div>
 
@@ -870,31 +900,31 @@ Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios di
           <div class="row">
             <h3>Site institucional</h3>
             <p>De 3 a 5 páginas: início, serviços, galeria e contato, com formulário, SEO regional e duas rodadas de ajustes. Para empresas que querem passar mais profissionalismo.</p>
-            <div class="pr">R$ 900<small>a partir de</small></div>
+            <div class="pr"><a href="https://wa.me/5588994428983?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20consultar%20o%20or%C3%A7amento%20de%3A%20Site%20institucional." target="_blank" rel="noopener noreferrer">Consultar orçamento</a></div>
           </div>
 
           <div class="row">
             <h3>Cardápio digital</h3>
             <p>Cardápio digital moderno e prático, organizado por categorias, com fotos dos produtos, QR Code para acesso rápido nas mesas.</p>
-            <div class="pr">R$ 250<small>a partir de</small></div>
+            <div class="pr"><a href="https://wa.me/5588994428983?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20consultar%20o%20or%C3%A7amento%20de%3A%20Card%C3%A1pio%20digital." target="_blank" rel="noopener noreferrer">Consultar orçamento</a></div>
           </div>
 
           <div class="row">
             <h3>Google Meu Negócio</h3>
             <p>Criação ou otimização do perfil: fotos, horários, categorias e palavras-chave locais, para turistas e moradores encontrarem você no Google Maps.</p>
-            <div class="pr">R$ 150<small>a partir de</small></div>
+            <div class="pr"><a href="https://wa.me/5588994428983?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20consultar%20o%20or%C3%A7amento%20de%3A%20Google%20Meu%20Neg%C3%B3cio." target="_blank" rel="noopener noreferrer">Consultar orçamento</a></div>
           </div>
 
           <div class="row">
             <h3>Automação simples</h3>
             <p>Respostas prontas no WhatsApp, ou pequenos sistemas sob medida, para poupar horas do seu dia.</p>
-            <div class="pr">R$ 300<small>a partir de</small></div>
+            <div class="pr"><a href="https://wa.me/5588994428983?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20consultar%20o%20or%C3%A7amento%20de%3A%20Automa%C3%A7%C3%A3o%20simples." target="_blank" rel="noopener noreferrer">Consultar orçamento</a></div>
           </div>
 
           <div class="row">
             <h3>Manutenção mensal</h3>
             <p>Pequenas alterações, backup e suporte por WhatsApp, para o site nunca ficar parado ou desatualizado.</p>
-            <div class="pr">R$ 50<small>por mês, a partir de</small></div>
+            <div class="pr"><a href="https://wa.me/5588994428983?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Wavece%20e%20gostaria%20de%20consultar%20o%20or%C3%A7amento%20de%3A%20Manuten%C3%A7%C3%A3o%20mensal." target="_blank" rel="noopener noreferrer">Consultar orçamento</a></div>
           </div>
         </div>
 
@@ -952,7 +982,7 @@ Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios di
           <div class="faq-item">
             <h3>Como funciona a manutenção mensal?</h3>
             <p>
-              É um plano opcional (a partir de R$ 50/mês) para quem não quer se preocupar com alterações técnicas. Sempre que precisar mudar valores, trocar fotos, atualizar horários ou incluir novos itens, basta mandar mensagem no WhatsApp que a Wavece atualiza o site para você.
+              É um plano opcional (valor sob consulta) para quem não quer se preocupar com alterações técnicas. Sempre que precisar mudar valores, trocar fotos, atualizar horários ou incluir novos itens, basta mandar mensagem no WhatsApp que a Wavece atualiza o site para você.
             </p>
           </div>
 
@@ -970,6 +1000,25 @@ Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios di
             </p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Seção: Guia WaveCE (Quixaba) -->
+    <section id="guia">
+      <div class="wrap guide">
+        <div>
+          <h2>Guia WaveCE: Praia de Quixaba</h2>
+          <p>Um guia local que reúne pousadas, barracas e a história da vila, cada uma com foto, mapa e botão de WhatsApp. É o mesmo tipo de presença digital que a Wavece cria para o seu negócio.</p>
+          <div class="cta-row">
+            <a class="btn btn-clay" href="quixaba/">Abrir o guia</a>
+            <a class="btn btn-ghost" href="https://wa.me/5588994428983?text=Ol%C3%A1!%20Quero%20divulgar%20meu%20neg%C3%B3cio%20no%20Guia%20WaveCE." target="_blank" rel="noopener noreferrer">Divulgar meu negócio</a>
+          </div>
+        </div>
+        <ul class="guide-list">
+          <li><strong>Onde ficar</strong>Chalés e pousadas com contato direto.</li>
+          <li><strong>Onde comer</strong>Barracas de praia e gastronomia local.</li>
+          <li><strong>O que conhecer</strong>Dunas, falésias, Lagoa de Josué e a Paixão de Cristo.</li>
+        </ul>
       </div>
     </section>
 
@@ -993,7 +1042,7 @@ Criamos soluções tecnológicas para o seu empreendimento: sites, cardápios di
   <footer>
     <div class="wrap">
       <span>© 2026 Wavece — Agência digital do Litoral Leste do Ceará.</span>
-      <span>Sites, cardápios digitais e Google Meu Negócio de Beberibe a Icapuí</span>
+      <span>Sites, cardápios digitais e Google Meu Negócio de Beberibe a Icapuí · <a href="quixaba/">Guia Wav</a></span>
     </div>
   </footer>
 </body>
